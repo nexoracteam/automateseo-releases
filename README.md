@@ -24,21 +24,31 @@
 
 ![Dashboard](assets/dashboard.png)
 
-## Why use it instead of a monthly SEO tool
+## Automate SEO vs Ahrefs, Semrush and Screaming Frog
 
-Most SEO suites charge a monthly subscription per seat and keep your data on their servers. Automate SEO is a desktop app: the core tools use free sources, and paid data is optional and billed by the provider only when you use it.
+Ahrefs and Semrush are online suites with a monthly subscription, and your data lives on their servers. Screaming Frog is a desktop crawler with a yearly licence. Automate SEO is a free desktop app: the core tools use free sources, and paid data is optional and billed by the provider only when you use it.
 
-| | Automate SEO | Typical SEO suite | Desktop crawler |
-|---|---|---|---|
-| Price | Free | Monthly subscription | Yearly licence |
-| Site audit (crawler) | Yes, 40+ checks | Yes | Yes |
-| Google Search Console data | Yes | Yes | Through add-ons |
-| Keyword ideas | Free (Google Autocomplete) | Yes | No |
-| Keyword volumes, rank tracking | Optional, your own key, cents per search | Included in the plan | No |
-| Does ChatGPT recommend you? | Yes (Prompt Tracking) | Some, as a paid add-on | No |
-| Fix titles, meta and alt text on WordPress | Yes, from the app | No | No |
-| Where your data lives | On your computer | Vendor's servers | On your computer |
-| AI assistant | Uses the ChatGPT plan you already have, or a free Gemini, Groq or Ollama model | Extra cost or none | No |
+| Feature | Automate SEO | Ahrefs | Semrush | Screaming Frog |
+|---|:---:|:---:|:---:|:---:|
+| **Price** | **Free** | from $129/mo | from $139.95/mo | Free up to 500 URLs, £199/yr |
+| Site audit (crawler) | ✅ | ✅ | ✅ | ✅ |
+| Site graph and crawl tree | ✅ | 🟡 | 🟡 | ✅ |
+| Google Search Console data | ✅ | ✅ | ✅ | ✅ |
+| Keyword ideas | ✅ free | ✅ | ✅ | ❌ |
+| Search volumes and difficulty | 🟡 your own key | ✅ | ✅ | ❌ |
+| Rank tracking | 🟡 your own key | ✅ | ✅ | ❌ |
+| Backlink data | 🟡 free sources, full data with your own key | ✅ | ✅ | 🟡 via API add-ons |
+| Does ChatGPT recommend you? | ✅ | 🟡 paid add-on | 🟡 paid add-on | ❌ |
+| AI assistant and weekly plan | ✅ your ChatGPT plan or a free model | 🟡 | 🟡 | ❌ |
+| Fix titles, meta and alt text on WordPress | ✅ | 🟡 | ❌ | ❌ |
+| Data stays on your computer | ✅ | ❌ | ❌ | ✅ |
+| Works without an account | ✅ | ❌ | ❌ | ✅ |
+| Mac and web access | ❌ Windows only | ✅ | ✅ | ✅ |
+| Team seats and shared projects | ❌ | ✅ | ✅ | 🟡 |
+
+✅ included 🟡 partial, paid add-on or needs an integration ❌ not available
+
+Prices come from each vendor's pricing page in December 2026 and may change. Ahrefs and Semrush have far bigger keyword and backlink databases; Automate SEO is built for people who want the everyday work done for free on their own machine.
 
 ## What it does
 
